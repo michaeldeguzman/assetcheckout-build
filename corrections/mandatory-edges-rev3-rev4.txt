@@ -1,0 +1,40 @@
+Mandatory edges on the Checkout_Create inputs, revisions 3 and 4
+
+Extracted on 2026-11-29 from the saved graphs of revisions 3 and 4 (3.xre and 4.xre). The saved graphs are not in this repo because they contain author stamps.
+Tool: a Python 3 script written for this extract, standard library only. It reads the two graph files read-only and uses the graph loader of graphdiff.py from the SDD Base odc-graph-diff skill (SDD Base commit 71f40b7). The script is not part of this repo.
+Content: element names, edge names, node types and true/false values only. No stamp fields, user names, emails, keys or tenant values are written here.
+Check: the output is identical when the same script is run on the original, unedited copies of the two graphs.
+Scope: the screen Checkout_Create and its elements Input_AssetName and Input_DueDate.
+
+Revision 3
+  Screen: Checkout_Create (node type IMobileScreen)
+  Element: Input_AssetName (node type OutSystems.Plugin.NRWidgets.Input)
+    Fields on the element whose name contains "Mandatory": none
+    Edges named Mandatory: 1
+    Edge Mandatory (relationType Parent) -> node type ExpressionAST
+      Edge Root (relationType Parent) -> node type Boolean
+        Field Value: true
+  Element: Input_DueDate (node type OutSystems.Plugin.NRWidgets.Input)
+    Fields on the element whose name contains "Mandatory": none
+    Edges named Mandatory: 1
+    Edge Mandatory (relationType Parent) -> node type ExpressionAST
+      Edge Root (relationType Parent) -> node type Boolean
+        Field Value: true
+
+Revision 4
+  Screen: Checkout_Create (node type IMobileScreen)
+  Element: Input_AssetName (node type OutSystems.Plugin.NRWidgets.Input)
+    Fields on the element whose name contains "Mandatory": none
+    Edges named Mandatory: 1
+    Edge Mandatory (relationType Parent) -> node type ExpressionAST
+      Edge Root (relationType Parent) -> node type Boolean
+        Field Value: true
+  Element: Input_DueDate (node type OutSystems.Plugin.NRWidgets.Input)
+    Fields on the element whose name contains "Mandatory": none
+    Edges named Mandatory: 1
+    Edge Mandatory (relationType Parent) -> node type ExpressionAST
+      Edge Root (relationType Parent) -> node type Boolean
+        Field Value: true
+
+What it shows
+In both revisions, each input has exactly one edge named Mandatory. It points to a node of type ExpressionAST, whose Root edge points to a node of type Boolean with the field Value set to true. Neither input has a field whose name contains "Mandatory". The edge, the node types and the value are the same in revision 3 and in revision 4. So the value is on an edge and not in a field of the input, and the inputs were already mandatory in revision 3.

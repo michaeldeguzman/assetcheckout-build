@@ -31,7 +31,7 @@ Other builds: [feedbacknotes-build](https://github.com/michaeldeguzman/feedbackn
 
 The notes and the build report in this repo say that the graph does not show Mandatory on the two inputs of `Checkout_Create`. That is wrong. In revisions 3 and 4, each input has an edge of type Mandatory to an expression node whose Boolean child has the value True. The value is on an edge, not in a field of the input node, and Kiro read only the fields. The default screen was also on an edge, so both misses had the same cause. Mentor was right that both inputs were already mandatory.
 
-`Reports/graphdiff/2-to-3-notes.md`, `Reports/graphdiff/3-to-4-notes.md`, `Reports/interventions.md` and `Reports/build/build-report.md` carry a dated correction under each wrong statement, and the original text is kept. `Prompts/007-fix-mandatory-inputs.md` is kept as it was sent, and the task results in `.kiro/specs/asset-checkout/tasks.md` carry dated corrections too. The prompt repeats the wrong statement. The SDD Base graph diff skill now says to read an element's edges before writing that something is missing.
+The build records are kept exactly as exported, so `Reports/graphdiff/2-to-3-notes.md`, `Reports/graphdiff/3-to-4-notes.md`, `Reports/interventions.md`, `Reports/build/build-report.md` and `.kiro/specs/asset-checkout/tasks.md` still contain the wrong statement, and so does `Prompts/007-fix-mandatory-inputs.md`, which is kept as it was sent. Each correction is listed in [corrections/CORRECTIONS.md](corrections/CORRECTIONS.md), with the line it refers to, and the evidence is in `corrections/mandatory-edges-rev3-rev4.txt`. The SDD Base graph diff skill now says to read an element's edges before writing that something is missing.
 
 ## Repository layout
 
@@ -59,6 +59,7 @@ Good places to start:
 - This is a sanitized export. Tenant names and identifiers, local paths, and OutSystems keys (app, portfolio, environment, publication, run, Mentor session and revision keys) were replaced with placeholders such as `<APP_KEY>` and `<RUN_KEY_1>`. A URL such as `your-tenant-dev.outsystems.app` does not resolve to a real tenant. The same value has the same placeholder throughout this repo.
 - The .oml file's author stamps contain the author's work email. Test account details and tenant identifiers were removed.
 - The `.oml` file is included as exported and has not been edited.
+- Corrections found after publishing are listed in [corrections/CORRECTIONS.md](corrections/CORRECTIONS.md). The build records in this repo are kept exactly as exported.
 - Raw agent session logs and the saved model graphs (`.xre`) are not included.
 - The files refer to SDD Base, which holds the generic steering and guides. It is not part of this repo.
 - The build was done with the tools and skills available in November 2026. Treat the reports as a record of that run and not as a guaranteed recipe.
