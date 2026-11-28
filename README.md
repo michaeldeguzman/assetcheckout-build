@@ -43,6 +43,7 @@ Prompts/                    the eight numbered prompts sent to Mentor
 Reports/                    browser checks and results, interventions log
 Reports/build/              working files of the spec-driven-build skill (spec.md, results, build report)
 Reports/graphdiff/          graph diff comparisons between revisions, with notes
+corrections/                corrections found after publishing, with a graph extract as evidence
 ```
 
 Good places to start:
