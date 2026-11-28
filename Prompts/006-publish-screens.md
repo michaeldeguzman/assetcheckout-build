@@ -1,0 +1,1 @@
+Publish the Asset Checkout application to the Development environment. Publish note: "Screens publish: Checkout_List and Checkout_Create (Staff only), server action CreateCheckoutRecord, Checkouts link in the menu. Checkout entity and Staff role unchanged." Do not make any other change.

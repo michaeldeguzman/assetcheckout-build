@@ -1,0 +1,65 @@
+{
+  "before": {
+    "revision": 3,
+    "nodes": 11473,
+    "edges": 21114
+  },
+  "after": {
+    "revision": 4,
+    "nodes": 11478,
+    "edges": 21126
+  },
+  "nodes": {
+    "added": 5,
+    "removed": 0,
+    "changed": 3,
+    "changed_content": 0
+  },
+  "edges": {
+    "added": 13,
+    "removed": 1,
+    "index_changed": 2,
+    "raw_added": 15,
+    "raw_removed": 3
+  },
+  "by_container": {
+    "IMobileScreen:Checkout_Create": {
+      "changed stamps": 1,
+      "changed layout": 2,
+      "added": 5
+    }
+  },
+  "detail": {
+    "IMobileScreen:Checkout_Create": [
+      [
+        "added",
+        "IIfNode",
+        "CheckoutForm.Valid?"
+      ],
+      [
+        "added",
+        "IEndNode",
+        "End"
+      ],
+      [
+        "added",
+        "ExpressionAST",
+        ""
+      ],
+      [
+        "added",
+        "CompoundIdentifier",
+        ""
+      ],
+      [
+        "added",
+        "Identifier",
+        ""
+      ]
+    ]
+  },
+  "scope": [
+    "IMobileScreen:Checkout_Create"
+  ],
+  "out_of_scope": []
+}

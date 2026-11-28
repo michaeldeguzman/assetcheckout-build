@@ -1,0 +1,1 @@
+Publish the Asset Checkout application to the Development environment. Publish note: "Data publish: Checkout entity (AssetName, DueDate, CreatedOn) and the template role AssetCheckout renamed to Staff. No screens." Do not make any other change.

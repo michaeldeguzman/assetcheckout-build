@@ -1,0 +1,1 @@
+Publish the Asset Checkout application to the Development environment. Publish note: "Template publish: Asset Checkout as created from the standard Web application template, untouched. Baseline for the data publish." Do not make any other change.

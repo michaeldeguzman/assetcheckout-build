@@ -1,0 +1,1 @@
+Publish the Asset Checkout application to the Development environment. Publish note: "Fix I-1: Checkout_Create Save action now ends without saving when the form is not valid (CheckoutForm.Valid check at the start of Save). No other change." Do not make any other change.

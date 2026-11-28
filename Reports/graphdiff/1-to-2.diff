@@ -1,0 +1,99 @@
+# Graph diff: revision 1 -> 2
+
+- Nodes 11,114 -> 11,148: 34 added, 0 removed, 14 changed (13 in content, the rest layout or stamps only).
+- Edges 20,411 -> 20,469: 58 added, 0 removed, 216 with a changed sibling index.
+
+## By element
+
+- IESpace:Asset Checkout: added 1, changed content 1
+- IEntity:Checkout: added 25
+- IMobileScreen:ChangePassword: changed content 1
+- IMobileScreen:InvalidPermissions: changed content 1
+- IMobileScreen:Login: changed content 2, changed stamps 1
+- IMobileScreen:RecoverPasswordRequest: changed content 1
+- IMobileScreen:RecoverPasswordReset: changed content 1
+- IMobileScreen:UserProfile: changed content 1
+- IRole:Staff: changed content 5
+- LIBRARY/2UmDme: added 8
+
+## Out of scope
+
+- IESpace:Asset Checkout
+- IMobileScreen:ChangePassword
+- IMobileScreen:InvalidPermissions
+- IMobileScreen:Login
+- IMobileScreen:RecoverPasswordRequest
+- IMobileScreen:RecoverPasswordReset
+- IMobileScreen:UserProfile
+
+Library entries (LIBRARY/...) are usually derived types and are not flagged. Check them if they look unexpected.
+
+## Content changes (first 50 per element)
+
+### IESpace:Asset Checkout
+- changed IRoleException Not Staff DisplayName
+- added IAttribute Checkout
+
+### IEntity:Checkout
+- added IEntity Checkout
+- added IEntityAttribute Id
+- added IEntityAttribute AssetName
+- added IEntityAttribute DueDate
+- added IEntityAttribute CreatedOn
+- added IIdentifierType Checkout Identifier
+- added IEntityAction CreateCheckout
+- added IEntityAction CreateOrUpdateCheckout
+- added IEntityAction CreateOrUpdateSomeCheckouts
+- added IEntityAction DeleteCheckout
+- added IEntityAction DeleteAllCheckouts
+- added IEntityAction GetCheckout
+- added IEntityAction GetCheckoutForUpdate
+- added IEntityAction UpdateCheckout
+- added IInputParameter Source
+- added IOutputParameter Id
+- added IInputParameter Source
+- added IOutputParameter Id
+- added IInputParameter SourceList
+- added IInputParameter Id
+- added IInputParameter Id
+- added IOutputParameter Record
+- added IInputParameter Id
+- added IOutputParameter Record
+- added IInputParameter Source
+
+### IMobileScreen:ChangePassword
+- changed IPermission Staff DisplayName
+
+### IMobileScreen:InvalidPermissions
+- changed IPermission Staff DisplayName
+
+### IMobileScreen:Login
+- changed IPermission Staff DisplayName
+- changed IExecuteClientActionNode CheckStaffRole DisplayName,Name
+
+### IMobileScreen:RecoverPasswordRequest
+- changed IPermission Staff DisplayName
+
+### IMobileScreen:RecoverPasswordReset
+- changed IPermission Staff DisplayName
+
+### IMobileScreen:UserProfile
+- changed IPermission Staff DisplayName
+
+### IRole:Staff
+- changed IRole Staff DisplayName,Name
+- changed ReferenceIAction CheckStaffRole DisplayName,Name
+- changed ReferenceIAction CheckStaffRole DisplayName,Name
+- changed ReferenceIAction GrantStaffRole DisplayName,Name
+- changed ReferenceIAction RevokeStaffRole DisplayName,Name
+
+### LIBRARY/2UmDme
+- added IAnonymousStructure Checkout Record
+- added IListType Checkout Record List
+- added RuntimeProperty Current
+- added RuntimeProperty EOF
+- added RuntimeProperty BOF
+- added RuntimeProperty CurrentRowNumber
+- added RuntimeProperty Length
+- added RuntimeProperty Empty
+

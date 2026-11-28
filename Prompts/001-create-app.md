@@ -1,0 +1,1 @@
+Create a new Reactive Web application named Asset Checkout in the portfolio with key `<PORTFOLIO_KEY>`. Use the standard Web application template, the same one the ODC Studio new-app wizard uses. Do nothing else.
