@@ -27,6 +27,12 @@ This build tested the summary check, the two log checks and the project scaffold
 
 Other builds: [feedbacknotes-build](https://github.com/michaeldeguzman/feedbacknotes-build) and [employee-catalog-builds](https://github.com/michaeldeguzman/employee-catalog-builds).
 
+## Correction (2026-11-29)
+
+The notes and the build report in this repo say that the graph does not show Mandatory on the two inputs of `Checkout_Create`. That is wrong. In revisions 3 and 4, each input has an edge of type Mandatory to an expression node whose Boolean child has the value True. The value is on an edge, not in a field of the input node, and Kiro read only the fields. The default screen was also on an edge, so both misses had the same cause. Mentor was right that both inputs were already mandatory.
+
+`Reports/graphdiff/2-to-3-notes.md`, `Reports/graphdiff/3-to-4-notes.md`, `Reports/interventions.md` and `Reports/build/build-report.md` carry a dated correction under each wrong statement, and the original text is kept. `Prompts/007-fix-mandatory-inputs.md` is kept as it was sent, and the task results in `.kiro/specs/asset-checkout/tasks.md` are not annotated. Both repeat the wrong statement. The SDD Base graph diff skill now says to read an element's edges before writing that something is missing.
+
 ## Repository layout
 
 ```
