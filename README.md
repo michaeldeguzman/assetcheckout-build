@@ -25,6 +25,8 @@ Browser checks against the acceptance criteria were run by Claude in Chrome, wit
 
 This build tested the summary check, the two log checks and the project scaffold's "Change it" path. Its lessons went into SDD Base commit 2c7c82b.
 
+Other builds: [feedbacknotes-build](https://github.com/michaeldeguzman/feedbacknotes-build) and [employee-catalog-builds](https://github.com/michaeldeguzman/employee-catalog-builds).
+
 ## Repository layout
 
 ```
